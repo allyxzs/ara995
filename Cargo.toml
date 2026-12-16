@@ -1,0 +1,18 @@
+[package]
+name = "ara995"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 995 Simulação de Universos — universo de brinquedo rotulado com partículas, galáxias simplificadas, níveis de detalhe e custo estimado, 100% local"
+license = "MIT"
+
+[lib]
+name = "ara995"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara995"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
