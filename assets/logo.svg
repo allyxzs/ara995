@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+<title>ARA 995 · Simulação de Universos</title>
+<rect width="240" height="240" rx="28" fill="#171208"/>
+<line x1="120" y1="18" x2="120" y2="196" stroke="#8a6a2a" stroke-width="4"/>
+<g fill="none" stroke="#c49a3f">
+  <circle cx="120" cy="112" r="82" stroke-width="6"/>
+  <ellipse cx="120" cy="112" rx="82" ry="28" stroke-width="4" transform="rotate(-18 120 112)"/>
+  <ellipse cx="120" cy="112" rx="28" ry="82" stroke-width="4" transform="rotate(14 120 112)"/>
+  <ellipse cx="120" cy="112" rx="82" ry="60" stroke-width="2.5" transform="rotate(38 120 112)"/>
+</g>
+<g fill="#f2d492" stroke="#7a5a1e">
+  <circle cx="76" cy="78" r="5"/><circle cx="158" cy="66" r="4"/><circle cx="172" cy="140" r="5"/>
+  <circle cx="88" cy="158" r="4"/><circle cx="140" cy="168" r="3.5"/><circle cx="64" cy="124" r="3.5"/>
+</g>
+<circle cx="120" cy="112" r="11" fill="#d9a83c" stroke="#7a5a1e" stroke-width="2"/>
+<path d="M120 188 L78 216 L162 216 Z" fill="#3a2b10" stroke="#8a6a2a" stroke-width="2"/>
+<rect x="62" y="216" width="116" height="9" rx="2" fill="#2c1f0e" stroke="#8a6a2a"/>
+</svg>

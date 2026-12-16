@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="600" viewBox="0 0 920 600">
+<title>ARA 995 · Simulação de Universos — esfera armilar de brinquedo</title>
+<style>
+  .tit { font: bold 25px Georgia, serif; fill: #e8d5a8; }
+  .sub { font: 14px Georgia, serif; fill: #b7a67e; }
+  .peq { font: 12px Georgia, serif; fill: #cbb98d; }
+</style>
+<rect width="920" height="600" fill="#171208"/>
+<rect x="14" y="14" width="892" height="572" fill="none" stroke="#8a6a2a" stroke-width="2"/>
+<rect x="22" y="22" width="876" height="556" fill="none" stroke="#4d3c17" stroke-width="1"/>
+<text x="46" y="62" class="tit">ARA 995 · Simulação de Universos</text>
+<text x="46" y="86" class="sub">esfera armilar de brinquedo — 48 corpos, 120 passos, semente 995 (simulação didática, não é cosmologia)</text>
+<!-- pedestal e eixo da esfera armilar -->
+<line x1="300" y1="42" x2="300" y2="512" stroke="#8a6a2a" stroke-width="3"/>
+<path d="M 300 488 L 218 548 L 382 548 Z" fill="#3a2b10" stroke="#8a6a2a" stroke-width="2"/>
+<rect x="196" y="548" width="208" height="14" fill="#2e2210" stroke="#8a6a2a"/>
+<!-- anéis armilares inclinados -->
+<g fill="none" stroke="#c49a3f">
+  <circle cx="300" cy="270" r="205" stroke-width="5"/>
+  <ellipse cx="300" cy="270" rx="205" ry="72" stroke-width="3.5" transform="rotate(-18 300 270)"/>
+  <ellipse cx="300" cy="270" rx="72" ry="205" stroke-width="3.5" transform="rotate(14 300 270)"/>
+  <ellipse cx="300" cy="270" rx="205" ry="150" stroke-width="2.5" transform="rotate(38 300 270)"/>
+  <ellipse cx="300" cy="270" rx="150" ry="205" stroke-width="2.5" transform="rotate(-52 300 270)"/>
+  <circle cx="300" cy="270" r="118" stroke-width="2"/>
+</g>
+<circle cx="300" cy="270" r="13" fill="#d9a83c" stroke="#7a5a1e" stroke-width="2"/>
+<circle cx="193.3" cy="192.0" r="3.4" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="239.0" cy="337.7" r="2.6" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="159.9" cy="377.8" r="3.1" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="220.2" cy="119.8" r="3.6" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="289.3" cy="420.8" r="3.2" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="212.2" cy="294.2" r="3.0" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="172.3" cy="182.6" r="2.5" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="345.6" cy="217.3" r="2.8" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="457.0" cy="341.5" r="3.9" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="471.6" cy="252.4" r="3.4" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="381.5" cy="432.1" r="2.7" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="333.9" cy="166.8" r="3.8" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="392.5" cy="146.2" r="3.3" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="390.8" cy="453.8" r="2.9" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="417.5" cy="326.6" r="3.5" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="386.4" cy="149.5" r="2.9" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="473.8" cy="299.9" r="3.0" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="168.2" cy="392.6" r="3.2" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="183.1" cy="206.6" r="3.7" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="393.2" cy="220.1" r="3.6" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="142.9" cy="293.1" r="3.3" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="358.4" cy="127.8" r="3.8" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="434.3" cy="266.2" r="3.2" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="193.5" cy="396.6" r="3.2" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="103.6" cy="240.9" r="4.0" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="382.1" cy="143.0" r="2.7" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="123.3" cy="281.3" r="2.8" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="225.8" cy="150.5" r="3.1" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="210.8" cy="103.4" r="3.3" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="398.9" cy="199.4" r="3.3" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="342.1" cy="167.6" r="4.0" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="376.1" cy="150.5" r="3.0" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="207.2" cy="380.4" r="3.1" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="201.5" cy="388.3" r="3.0" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="247.9" cy="398.4" r="4.1" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="246.5" cy="356.7" r="3.4" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="217.1" cy="129.4" r="4.1" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="121.0" cy="284.4" r="3.2" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="462.8" cy="252.4" r="4.0" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="228.7" cy="109.5" r="2.5" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="187.8" cy="196.4" r="3.5" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="402.8" cy="184.5" r="2.7" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="219.3" cy="115.3" r="2.9" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="437.7" cy="359.8" r="2.8" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="226.3" cy="304.3" r="4.1" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="397.0" cy="184.4" r="3.5" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="299.5" cy="438.8" r="3.2" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+<circle cx="421.3" cy="312.7" r="3.3" fill="#f2d492" stroke="#7a5a1e" stroke-width="0.6"/>
+
+<text x="590" y="150" class="sub">custo estimado por nível de detalhe</text>
+<text x="590" y="172" class="peq">(barras em escala logarítmica; nível da demo em latão vivo)</text>
+<rect x="590" y="334.9" width="52" height="140.1" fill="#5d4a26" stroke="#2e2410"/>
+<text x="616" y="326.9" class="peq" text-anchor="middle">270.720 ops</text>
+<text x="616" y="495" class="peq" text-anchor="middle">nível 0</text>
+<text x="616" y="512" class="peq" text-anchor="middle">partícula</text>
+<rect x="668" y="311.6" width="52" height="163.4" fill="#b8862b" stroke="#2e2410"/>
+<text x="694" y="303.6" class="peq" text-anchor="middle">2.165.760 ops</text>
+<text x="694" y="495" class="peq" text-anchor="middle">nível 1</text>
+<text x="694" y="512" class="peq" text-anchor="middle">galáxia</text>
+<rect x="746" y="288.3" width="52" height="186.7" fill="#5d4a26" stroke="#2e2410"/>
+<text x="772" y="280.3" class="peq" text-anchor="middle">17.326.080 ops</text>
+<text x="772" y="495" class="peq" text-anchor="middle">nível 2</text>
+<text x="772" y="512" class="peq" text-anchor="middle">sistema estelar</text>
+<rect x="824" y="265.0" width="52" height="210.0" fill="#5d4a26" stroke="#2e2410"/>
+<text x="850" y="257.0" class="peq" text-anchor="middle">138.608.640 ops</text>
+<text x="850" y="495" class="peq" text-anchor="middle">nível 3</text>
+<text x="850" y="512" class="peq" text-anchor="middle">planeta</text>
+
+<text x="46" y="578" class="peq">aglomerados 20 · maior 6 corpos · raio médio 8,07 · detalhe não simula cada subentidade: a conta é o recado</text>
+</svg>
